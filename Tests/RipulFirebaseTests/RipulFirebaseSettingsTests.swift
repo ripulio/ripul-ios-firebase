@@ -1,4 +1,5 @@
 import XCTest
+@testable import RipulFirebaseCore
 @testable import RipulFirebase
 
 final class RipulFirebaseSettingsTests: XCTestCase {

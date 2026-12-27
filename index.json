@@ -6,5 +6,13 @@
     "harness": "antigravity",
     "machineId": "machine-B62369ADA3BD4449B18F7774774CDC89",
     "agentId": "machine-B62369ADA3BD4449B18F7774774CDC89/cli_282e1c80-a301-4188-b124-672c5560b2a5"
+  },
+  "e3e008ea7cf8ca38d0ee3ec4b6fc6181452e8771": {
+    "sessionId": "282e1c80-a301-4188-b124-672c5560b2a5",
+    "branch": "main",
+    "chatId": "cli_282e1c80-a301-4188-b124-672c5560b2a5",
+    "harness": "antigravity",
+    "machineId": "machine-B62369ADA3BD4449B18F7774774CDC89",
+    "agentId": "machine-B62369ADA3BD4449B18F7774774CDC89/cli_282e1c80-a301-4188-b124-672c5560b2a5"
   }
 }

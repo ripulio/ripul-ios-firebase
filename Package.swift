@@ -13,7 +13,7 @@ let package = Package(
         .library(name: "RipulFirebaseAnalytics", targets: ["RipulFirebaseAnalytics"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/ripulio/ripul-ios-sdk", from: "0.10.17"),
+        .package(url: "https://github.com/ripulio/ripul-ios-sdk", from: "0.10.20"),
         .package(url: "https://github.com/firebase/firebase-ios-sdk", "11.0.0"..<"13.0.0"),
     ],
     targets: [
